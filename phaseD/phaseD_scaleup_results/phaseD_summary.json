@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-12-18T02:17:31.301919+00:00",
+  "total_wall_min": 57.23,
+  "n_params": 8577,
+  "config": {
+    "grid_size": 128,
+    "domain_min": -1.0,
+    "domain_max": 1.0,
+    "hidden_dim": 64,
+    "omega_0": 15.0,
+    "learning_rate": 0.001,
+    "target_loss": 0.0001,
+    "max_steps": 10000,
+    "num_pools": 50,
+    "pool_size": 1000,
+    "base_seed": 200000,
+    "probe_points": 256,
+    "eps_floor": 1e-08,
+    "julia_c": "(-0.4+0.6j)",
+    "julia_max_iter": 8,
+    "julia_zoom": 1.15,
+    "julia_w_band": 2.8,
+    "num_workers": 11,
+    "worker_chunksize": 25,
+    "output_dir": "phaseD_scaleup_results"
+  }
+}

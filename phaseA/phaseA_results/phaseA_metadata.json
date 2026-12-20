@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-12-16T07:25:30.877704+00:00",
+  "device": "mps",
+  "config": {
+    "grid_size": 64,
+    "domain_min": -1.0,
+    "domain_max": 1.0,
+    "petal_a": 0.5,
+    "petal_b": 0.25,
+    "petal_k": 5,
+    "radial_sharpness": 25.0,
+    "hidden_dim": 32,
+    "omega_0": 15.0,
+    "learning_rate": 0.001,
+    "target_loss": 0.0001,
+    "max_steps": 8000,
+    "num_raw_seeds": 750,
+    "base_seed": 20000,
+    "seeds_per_quadrant": 20,
+    "sampling_rng_seed": 42,
+    "probe_points": 256,
+    "eps_floor": 1e-08,
+    "num_workers": 11,
+    "output_dir": "phaseA_results"
+  },
+  "median_grad_norm": 1.1516645622774062,
+  "median_topo_score": 66.29816855297061,
+  "quadrant_counts_all_750": {
+    "Q1_HighTopo_LowGrad": 206,
+    "Q2_HighTopo_HighGrad": 169,
+    "Q3_LowTopo_LowGrad": 169,
+    "Q4_LowTopo_HighGrad": 206
+  },
+  "timing_sec": {
+    "extrinsic_scan_750": 1.647,
+    "intrinsic_topo_scan_750": 8.723,
+    "training_80_seeds": 218.349
+  }
+}

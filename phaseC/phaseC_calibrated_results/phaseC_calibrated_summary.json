@@ -1,0 +1,30 @@
+{
+  "timestamp_utc": "2026-12-17T03:59:41.253293+00:00",
+  "total_wall_min": 23.94,
+  "config": {
+    "grid_size": 64,
+    "domain_min": -1.0,
+    "domain_max": 1.0,
+    "petal_a": 0.5,
+    "petal_b": 0.25,
+    "petal_k": 5,
+    "radial_sharpness": 25.0,
+    "spiral_k": 1.3,
+    "spiral_alpha": 25.0,
+    "chirp_f0": 1.5,
+    "chirp_f1": 2.5,
+    "hidden_dim": 32,
+    "omega_0": 15.0,
+    "learning_rate": 0.001,
+    "target_loss": 0.0001,
+    "max_steps": 10000,
+    "num_pools": 30,
+    "pool_size": 1000,
+    "base_seed": 150000,
+    "probe_points": 256,
+    "eps_floor": 1e-08,
+    "num_workers": 11,
+    "worker_chunksize": 25,
+    "output_dir": "phaseC_calibrated_results"
+  }
+}

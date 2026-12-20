@@ -123,7 +123,7 @@ Betti-Init/
 All experiments were executed in Python using PyTorch (Apple Silicon MPS / CUDA / CPU) and `ripser.py` for multi-core CPU Vietoris–Rips persistent homology.
 
 ```bash
-git clone [https://github.com/sapun-sunar/Betti-Init.git](https://github.com/sapun-sunar/Betti-Init.git)
+git clone https://github.com/sapun-sunar/Betti-Init.git
 cd Betti-Init
 
 python3 -m venv .venv
@@ -135,20 +135,28 @@ pip install torch numpy pandas scipy matplotlib ripser
 Every figure (600-DPI `.png` + vector `.pdf`) and Holm–Bonferroni statistical table can be reproduced directly from the included CSV datasets in seconds:
 
 ```bash
-(cd phaseA && python3 phaseA_stats.py)
-(cd phaseB && python3 phaseB1_stats.py && python3 phaseB2_stats.py)
-(cd phaseC && python3 phaseC_stats.py)
-(cd phaseD && python3 phaseD_stats.py)
+cd phaseA && python3 phaseA_stats.py
+cd ..
+cd phaseB && python3 phaseB1_stats.py && python3 phaseB2_stats.py
+cd ..
+cd phaseC && python3 phaseC_stats.py
+cd ..
+cd phaseD && python3 phaseD_stats.py
+cd ..
 ```
 
 ### 3. Re-Running Full Seed-Screening & Training Experiments from Scratch
 > **Note:** Full runs screen 25,000–50,000 candidate seeds per phase and overwrite the corresponding CSVs in `*_results/`.
 
 ```bash
-(cd phaseA && python3 phaseA.py)
-(cd phaseB && python3 phaseB1.py && python3 phaseB2.py)
-(cd phaseC && python3 phaseC.py)
-(cd phaseD && python3 phaseD.py)
+cd phaseA && python3 phaseA.py
+cd ..
+cd phaseB && python3 phaseB1.py && python3 phaseB2.py
+cd ..
+cd phaseC && python3 phaseC.py
+cd ..
+cd phaseD && python3 phaseD.py
+cd ..
 ```
 
 ---
@@ -162,7 +170,7 @@ If you use this code or data in your research, please cite:
   title  = {Intrinsic Manifold Topology Governs Nonlinear Convergence in Sinusoidal Implicit Neural Representations},
   author = {Sunar, Sapun},
   year   = {2026},
-  note   = {Department of Physics and Mathematics, Arkansas State University. Code: \url{[https://github.com/sapun-sunar/Betti-Init](https://github.com/sapun-sunar/Betti-Init)}}
+  note   = {Department of Physics and Mathematics, Arkansas State University. Code: \url{https://github.com/sapun-sunar/Betti-Init}}
 }
 ```
 

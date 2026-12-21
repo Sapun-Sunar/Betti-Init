@@ -131,7 +131,7 @@ def main():
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.10), ncol=3, frameon=True, fontsize=9)
     ax.grid(alpha=0.2)
 
-    fig.tight_layout()
+    fig.subplots_adjust(top=0.88, bottom=0.14)
     fig.savefig(OUT_PNG, dpi=600, bbox_inches="tight", pad_inches=0.15)
     fig.savefig(OUT_PDF, bbox_inches="tight", pad_inches=0.15)
     print(f"\nSaved 600-DPI PNG to: {OUT_PNG}")
